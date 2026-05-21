@@ -1,0 +1,82 @@
+<!doctype html>
+<html lang="nl">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Feedr menuplanning</title>
+    <link rel="stylesheet" href="/styles.css" />
+  </head>
+  <body>
+    <main class="app-shell">
+      <header class="topbar">
+        <div>
+          <p class="eyebrow">Feedr</p>
+          <h1>Menuplanning</h1>
+        </div>
+        <div class="status" aria-live="polite">
+          <span class="status-dot" id="statusDot"></span>
+          <span id="statusText">Laden</span>
+        </div>
+      </header>
+
+      <section class="date-band" aria-label="Dagkeuze">
+        <button class="icon-button" id="previousDay" title="Vorige dag" aria-label="Vorige dag">
+          <span aria-hidden="true">‹</span>
+        </button>
+        <input id="dateInput" type="date" aria-label="Datum" />
+        <button class="icon-button" id="nextDay" title="Volgende dag" aria-label="Volgende dag">
+          <span aria-hidden="true">›</span>
+        </button>
+        <button class="text-button" id="todayButton">Vandaag</button>
+      </section>
+
+      <section class="hero-band">
+        <div>
+          <p class="label">Vandaag</p>
+          <h2 id="menuDate">Dinsdag 19 mei 2026</h2>
+          <p id="menuMeta">Menu wordt geladen</p>
+        </div>
+        <div class="clock-panel">
+          <p class="label">Nu</p>
+          <strong id="clock">--:--</strong>
+        </div>
+      </section>
+
+      <section class="summary-strip" id="summaryStrip" aria-label="Menu samenvatting"></section>
+
+      <section id="messageArea" class="message-area" hidden></section>
+      <section id="menuSections" class="menu-sections" aria-live="polite"></section>
+    </main>
+
+    <template id="summaryTemplate">
+      <article class="summary-tile">
+        <strong></strong>
+        <span></span>
+      </article>
+    </template>
+
+    <template id="sectionTemplate">
+      <section class="menu-section">
+        <div class="section-heading">
+          <h3></h3>
+          <span></span>
+        </div>
+        <div class="item-grid"></div>
+      </section>
+    </template>
+
+    <template id="itemTemplate">
+      <article class="menu-item">
+        <div class="item-topline">
+          <span class="item-type"></span>
+          <div class="diet-tags"></div>
+        </div>
+        <h4></h4>
+        <p class="ingredients"></p>
+        <div class="allergens"></div>
+      </article>
+    </template>
+
+    <script src="/app.js" defer></script>
+  </body>
+</html>

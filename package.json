@@ -1,0 +1,14 @@
+{
+  "name": "feedr-menuplanning",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Feedr menuplanning die live dagmenu's uit Google Sheets leest.",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "test": "node test/parse-menu.test.js"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
